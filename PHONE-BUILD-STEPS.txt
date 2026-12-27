@@ -1,0 +1,19 @@
+PHONE-ONLY BUILD GUIDE (GitHub Actions)
+
+1. Download and extract this ZIP on your Android phone.
+2. In Chrome, open https://github.com and sign in/create an account.
+3. Tap + > New repository. Name it DestinyBillManager. Choose Public or Private, then Create repository.
+4. On the empty repository page choose Add file > Upload files.
+5. Upload the extracted project contents (app folder, build.gradle.kts, settings.gradle.kts,
+   gradle.properties, and README). Do not upload the ZIP itself. Commit to main.
+6. Create the workflow file: Add file > Create new file. Enter this exact path:
+   .github/workflows/android.yml
+7. Paste the contents of .github/workflows/android.yml from this project (open it in a text editor),
+   then commit to main.
+8. Open the repository's Actions tab. Choose Build Android APK, then Run workflow.
+9. When the run is green, open it and download the artifact named Destiny-Bill-Manager-APK.
+10. Extract the artifact ZIP and tap app-debug.apk to install. If Android asks, allow Chrome/Files
+    to install unknown apps for this installation, then install.
+
+IMPORTANT: This requires a GitHub account and internet. The APK is built in GitHub's cloud;
+this phone does not build it locally. The APK is a debug build, suitable for testing, not Play Store release.
